@@ -1,0 +1,11 @@
+{
+  "name": "coco-de-guide",
+  "version": "1.0.0",
+  "description": "dbt data engineering conventions and workflows for the TPC-H transformation project",
+  "author": {
+    "name": "Nadja Belonogova"
+  },
+  "skills": "./skills",
+  "agents": "./agents",
+  "hooks": "./hooks/hooks.json"
+}
